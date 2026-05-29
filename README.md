@@ -4,6 +4,10 @@ An experimental implementation of a two-wheel self-balancing robot based on inve
 
 The project focused on real-time balance stabilization using PID feedback control and sensor fusion techniques. Orientation data from the MPU6050 IMU sensor was processed and used to continuously stabilize the robot during operation.
 
+## Project Timeline
+
+2024
+
 ## Features
 
 * PID-based balance control
