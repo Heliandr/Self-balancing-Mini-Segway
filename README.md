@@ -55,7 +55,6 @@ The robot was modeled as an inverted pendulum system and stabilized using a PID 
 * Kalman Filter
 * Embedded Systems
 
-<img width="636" height="732" alt="Screenshot 2026-05-29 160918" src="https://github.com/user-attachments/assets/2d4f101f-dea9-4f18-9a1c-559529e51da3" />
 
 
 A short demonstration video of the robot operation is included in this repository.
