@@ -56,5 +56,5 @@ The robot was modeled as an inverted pendulum system and stabilized using a PID 
 * Embedded Systems
 
 
+<img width="281" height="500" alt="mini_segway_demo" src="https://github.com/user-attachments/assets/9e83197a-5cec-4275-8deb-2b4c73328be6" />
 
-A short demonstration video of the robot operation is included in this repository.
